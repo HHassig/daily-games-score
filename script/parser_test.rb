@@ -144,6 +144,13 @@ class ParserTest < Minitest::Test
     assert_parsed "zip", "Zip #532\n0:45 🏁\nlnkd.in/zip.", timer: 45, numeric_score: "0:45"
   end
 
+  # --- Sumbreak ---------------------------------------------------------
+  def test_sumbreak_goldens
+    assert_parsed "sumbreak", "Sumbreak #17 | 0:18 \u{1F522}\nWith no hints & no backtracks.\nlnkd.in/sumbreak.",
+                  edition: 17, timer: 18, secondary_timer: 0, gameday: "2026-12-04"
+    assert_parsed "sumbreak", "Sumbreak #17\n1:05 \u{1F522}\nWith no hints & 3 backtracks\nlnkd.in/sumbreak.", timer: 65, secondary_timer: 3
+  end
+
   # --- Wend / Patches ---------------------------------------------------
   def test_wend_goldens
     assert_parsed "wend", "Wend #84 | 0:21 🌀\nWith no hints & no backtracks\nlnkd.in/wend.",
@@ -205,7 +212,7 @@ class ParserTest < Minitest::Test
   NAMES = {
     "wordle" => "wordle", "connections" => "connections",
     "connections: sports edition" => "sportsconnections", "strands" => "strands",
-    "pinpoint" => "pinpoint", "zip" => "zip", "wend" => "wend", "patches" => "patches",
+    "pinpoint" => "pinpoint", "zip" => "zip", "wend" => "wend", "sumbreak" => "sumbreak", "patches" => "patches",
     "tango" => "tango", "queens" => "queens", "crossclimb" => "crossclimb",
     "mini sudoku" => "minisudoku", "the mini" => "minicrossword",
   }.freeze

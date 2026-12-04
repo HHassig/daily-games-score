@@ -7,6 +7,7 @@ class ParseResult
     "pinpoint"          => ParsePinpoint,
     "zip"               => ParseZip,
     "wend"              => ParseWend,
+    "sumbreak"          => ParseSumbreak,
     "patches"           => ParsePatches,
     "tango"             => ParseTango,
     "queens"            => ParseQueens,

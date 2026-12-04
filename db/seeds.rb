@@ -14,6 +14,7 @@ nyt = Network.find_or_create_by!(name: "New York Times") { |n| n.url = "https://
 
 [
   { name: "wend",       display_name: "Wend",        logo: "/games/wend.svg",       network: linkedin, url: "https://linkedin.com/games/wend" },
+  { name: "sumbreak",   display_name: "Sumbreak",    logo: "/games/sumbreak.svg",   network: linkedin, url: "https://www.linkedin.com/games/sumbreak" },
   { name: "patches",    display_name: "Patches",     logo: "/games/patches.svg",    network: linkedin, url: "https://linkedin.com/games/patches" },
   { name: "minisudoku", display_name: "Mini Sudoku", logo: "/games/minisudoku.svg", network: linkedin, url: "https://linkedin.com/games/minisudoku" },
   { name: "minicrossword", display_name: "The Mini", logo: "/games/mini.svg",       network: nyt,      url: "https://www.nytimes.com/crosswords/game/mini" },
