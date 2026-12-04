@@ -67,3 +67,6 @@ group :test do
 end
 
 gem "dockerfile-rails", ">= 1.7", :group => :development
+
+# json 3.x removed the quirks_mode keyword a dependency still passes during assets:precompile (2026-12-04)
+gem "json", "~> 2.15"
